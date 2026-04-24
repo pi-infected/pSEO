@@ -1,0 +1,28 @@
+# Fichiers de travail internes — non destinés au partage public.
+next-step.txt
+plan.txt
+todo.txt
+
+# Playbook principal — contenu payant, distribué séparément.
+programmatic-saas-seo-playbook.txt
+
+# Environnements Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Editeur
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets et variables d'environnement
+.env
+.env.local
+*.env

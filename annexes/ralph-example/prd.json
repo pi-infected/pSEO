@@ -1,0 +1,15 @@
+{
+  "project": "My App",
+  "tasks": [
+    {
+      "id": "US-001",
+      "title": "Add auth middleware",
+      "description": "Implement JWT auth for /api/",
+      "category": "backend",
+      "priority": 1,
+      "steps_to_verify": ["curl /api/protected → 401", "login → valid token"],
+      "passes": false,
+      "notes": "... 10-20 tasks max per run"
+    }
+  ]
+}

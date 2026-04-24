@@ -1,0 +1,1 @@
+ALLOWED_TOOLS="Read,Write,Edit,Bash(*),Bash(ls),Bash(npm *),Bash(mkdir*),Bash(cat),Bash(grep),Bash(jq),Bash(pnpm*),Bash(touch*),Bash(git*),Bash(LD_PRELOAD*),Browse,Search,WebSearch,web_search,WebFetch,BrowsePage,Skill,mcp__plugin_playwright_playwright__browser_navigate"
